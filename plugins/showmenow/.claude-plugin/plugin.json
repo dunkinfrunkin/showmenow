@@ -1,0 +1,19 @@
+{
+  "name": "showmenow",
+  "displayName": "Show Me Now",
+  "version": "1.0.0",
+  "description": "Small-business jobs done by your AI, from the Show Me Now guide: answer leads, book jobs, chase invoices, ask for reviews. Free to add; the full job guides unlock with a Show Me Now purchase.",
+  "author": {
+    "name": "Show Me Now",
+    "url": "https://showmenow.ai"
+  },
+  "homepage": "https://showmenow.ai",
+  "license": "MIT",
+  "keywords": [
+    "small business",
+    "customer messages",
+    "invoices",
+    "reviews",
+    "bookings"
+  ]
+}

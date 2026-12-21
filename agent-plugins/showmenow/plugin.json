@@ -1,0 +1,42 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "showmenow",
+  "version": "1.0.0",
+  "description": "Small-business jobs done by your AI, from the Show Me Now guide: answer leads, book jobs, chase invoices, ask for reviews. Free to add; the full job guides unlock with a Show Me Now purchase.",
+  "author": {
+    "name": "Show Me Now",
+    "url": "https://showmenow.ai"
+  },
+  "homepage": "https://showmenow.ai",
+  "license": "MIT",
+  "keywords": [
+    "small business",
+    "customer messages",
+    "invoices",
+    "reviews",
+    "bookings"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Show Me Now",
+        "shortDescription": "Small-business jobs, done",
+        "longDescription": "Small-business jobs done by your AI, from the Show Me Now guide: answer leads, book jobs, chase invoices, ask for reviews. Free to add; the full job guides unlock with a Show Me Now purchase. Ask in your own words; Show Me Now picks the matching job guide and follows its steps. It drafts every message, and you approve each send.",
+        "developerName": "Fractal Labs LLC",
+        "category": "Productivity",
+        "capabilities": [],
+        "websiteURL": "https://showmenow.ai",
+        "privacyPolicyURL": "https://showmenow.ai/privacy",
+        "termsOfServiceURL": "https://showmenow.ai/terms",
+        "defaultPrompt": [
+          "What can Show Me Now do for my business?",
+          "Help me set up my business facts sheet",
+          "Answer this new lead for me"
+        ],
+        "brandColor": "#2337FF",
+        "composerIcon": "./assets/icon.svg",
+        "logo": "./assets/icon.svg"
+      }
+    }
+  }
+}

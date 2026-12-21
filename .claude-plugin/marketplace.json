@@ -1,0 +1,13 @@
+{
+  "name": "showmenow",
+  "description": "Show Me Now: small-business jobs done by your AI",
+  "owner": { "name": "Show Me Now", "url": "https://showmenow.ai" },
+  "plugins": [
+    {
+      "name": "showmenow",
+      "source": "./plugins/showmenow",
+      "description": "Small-business jobs done by your AI: answer leads, book jobs, chase invoices, ask for reviews. Free to add; the full job guides unlock with a Show Me Now purchase.",
+      "version": "1.0.0"
+    }
+  ]
+}
