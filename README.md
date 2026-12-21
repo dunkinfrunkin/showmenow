@@ -9,7 +9,7 @@ Free to add. The full job guides unlock with a purchase at [showmenow.ai](https:
 In Claude Code or Claude desktop:
 
 ```
-/plugin marketplace add <this repo>
+/plugin marketplace add dunkinfrunkin/showmenow
 /plugin install showmenow@showmenow
 ```
 
