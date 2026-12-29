@@ -7,7 +7,7 @@ The plugin picks the matching Show Me Now job and follows its steps. It drafts e
 ## What you get
 
 - Free: the job list and the ground rules (your AI drafts, you approve; it asks for missing facts instead of guessing).
-- After signing in with your Ask Frank Chan account (the email you bought the playbook with): all 56 job guides, each with its steps, checks and message templates.
+- After signing in with your Ask Frank Chan account (the email you bought the playbook with): all 57 job guides, each with its steps, checks and message templates.
 
 ## Data
 
