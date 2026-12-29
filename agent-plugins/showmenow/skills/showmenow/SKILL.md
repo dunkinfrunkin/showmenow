@@ -1,6 +1,6 @@
 ---
 name: showmenow
-description: Runs small-business jobs from the Show Me Now guide by fetching the matching job guide from the Show Me Now app. Use when the owner says things like "answer this new lead", "chase my unpaid invoices", "remind customers about appointments", "ask for reviews", "write an estimate from my notes", "who called last night", "summarize my week" or "what can Show Me Now do".
+description: Runs small-business jobs from Frank Chan's Business AI Playbook by fetching the matching job guide from the Show Me Now app. Use when the owner says things like "answer this new lead", "chase my unpaid invoices", "remind customers about appointments", "ask for reviews", "write an estimate from my notes", "who called last night", "summarize my week" or "what can Show Me Now do".
 ---
 
 # Show Me Now
