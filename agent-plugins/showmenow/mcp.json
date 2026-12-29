@@ -2,7 +2,7 @@
   "mcpServers": {
     "showmenow": {
       "type": "http",
-      "url": "https://mcp.showmenow.ai/mcp"
+      "url": "https://mcp.askfrankchan.com/mcp"
     }
   }
 }

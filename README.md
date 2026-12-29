@@ -2,7 +2,7 @@
 
 Small-business jobs done by your AI: answer new leads, book jobs, chase invoices, ask for reviews. Your AI drafts each message and you approve every send.
 
-Free to add. The full job guides unlock with a purchase at [showmenow.ai](https://showmenow.ai).
+Free to add. The full job guides unlock with a purchase at [askfrankchan.com](https://askfrankchan.com).
 
 ## Claude
 
@@ -13,7 +13,7 @@ In Claude Code or Claude desktop:
 /plugin install showmenow@showmenow
 ```
 
-Or add the connector directly: `https://mcp.showmenow.ai/mcp`.
+Or add the connector directly: `https://mcp.askfrankchan.com/mcp`.
 
 ## ChatGPT and Grok
 
@@ -21,6 +21,6 @@ Or add the connector directly: `https://mcp.showmenow.ai/mcp`.
 
 ## Privacy
 
-The plugin sends only the job name and your sign-in email to `mcp.showmenow.ai`. It never sees your messages, files or customer data. [Privacy policy](https://showmenow.ai/privacy).
+The plugin sends only the job name and your sign-in email to `mcp.askfrankchan.com`. It never sees your messages, files or customer data. [Privacy policy](https://askfrankchan.com/privacy).
 
 Published by Fractal Labs LLC.

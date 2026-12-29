@@ -1,13 +1,13 @@
 {
   "name": "showmenow",
   "displayName": "Show Me Now",
-  "version": "1.3.2",
+  "version": "1.3.3",
   "description": "Small-business jobs done by your AI, from the Show Me Now guide: answer leads, book jobs, chase invoices, ask for reviews. Free to add; the full job guides unlock with a Show Me Now purchase.",
   "author": {
     "name": "Show Me Now",
-    "url": "https://showmenow.ai"
+    "url": "https://askfrankchan.com"
   },
-  "homepage": "https://showmenow.ai",
+  "homepage": "https://askfrankchan.com",
   "license": "MIT",
   "keywords": [
     "small business",

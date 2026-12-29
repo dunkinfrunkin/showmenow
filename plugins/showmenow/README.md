@@ -1,6 +1,6 @@
 # Show Me Now
 
-Small-business jobs done by your AI, from the Show Me Now guide (https://showmenow.ai). Ask in your own words: "answer this new
+Small-business jobs done by your AI, from the Show Me Now guide (https://askfrankchan.com). Ask in your own words: "answer this new
 lead", "chase my unpaid invoices", "ask last week's customers for a review", "write my after-hours greeting".
 The plugin picks the matching Show Me Now job and follows its steps. It drafts every message, and you approve each send.
 
@@ -11,7 +11,7 @@ The plugin picks the matching Show Me Now job and follows its steps. It drafts e
 
 ## Data
 
-This plugin connects to the Show Me Now connector at mcp.showmenow.ai. When your AI needs a job guide, it asks the
+This plugin connects to the Show Me Now connector at mcp.askfrankchan.com. When your AI needs a job guide, it asks the
 server for that guide by name. The server receives only the job name and your Show Me Now sign-in. It never receives
 your messages, files or customer data, and it keeps no record of your conversations.
-Privacy policy: https://showmenow.ai/privacy. Terms: https://showmenow.ai/terms.
+Privacy policy: https://askfrankchan.com/privacy. Terms: https://askfrankchan.com/terms.
