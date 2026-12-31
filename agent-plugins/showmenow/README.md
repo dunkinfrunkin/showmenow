@@ -2,11 +2,11 @@
 
 Small-business jobs done by your AI, from Frank Chan's Business AI Playbook (https://askfrankchan.com). Ask in your own words: "answer this new
 lead", "chase my unpaid invoices", "ask last week's customers for a review", "write my after-hours greeting".
-The plugin picks the matching Show Me Now job and follows its steps. It drafts every message, and you approve each send.
+The plugin picks the matching Show Me Now job and follows its steps. You decide what it may send on its own.
 
 ## What you get
 
-- Free: the job list and the ground rules (your AI drafts, you approve; it asks for missing facts instead of guessing).
+- Free: the job list and the ground rules (your AI drafts and you approve, unless you turn on sending for a job; it asks for missing facts instead of guessing).
 - After signing in with your Ask Frank Chan account (the email you bought the playbook with): all 57 job guides, each with its steps, checks and message templates.
 
 ## Data

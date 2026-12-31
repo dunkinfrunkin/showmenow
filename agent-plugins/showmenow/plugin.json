@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "showmenow",
-  "version": "1.5.4",
+  "version": "1.6.0",
   "description": "Small-business jobs done by your AI, from Frank Chan's Business AI Playbook: answer leads, book jobs, chase invoices, ask for reviews. Free to add; the full job guides unlock when you own the playbook.",
   "author": {
     "name": "Show Me Now",
@@ -21,7 +21,7 @@
       "interface": {
         "displayName": "Show Me Now",
         "shortDescription": "Small-business jobs, done",
-        "longDescription": "Small-business jobs done by your AI, from Frank Chan's Business AI Playbook: answer leads, book jobs, chase invoices, ask for reviews. Free to add; the full job guides unlock when you own the playbook. Ask in your own words; Show Me Now picks the matching job guide and follows its steps. It drafts every message, and you approve each send.",
+        "longDescription": "Small-business jobs done by your AI, from Frank Chan's Business AI Playbook: answer leads, book jobs, chase invoices, ask for reviews. Free to add; the full job guides unlock when you own the playbook. Ask in your own words; Show Me Now picks the matching job guide and follows its steps. You decide what it may send on its own.",
         "developerName": "Fractal Labs LLC",
         "category": "Productivity",
         "capabilities": [],

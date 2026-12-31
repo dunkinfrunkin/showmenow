@@ -1,6 +1,6 @@
 # Show Me Now
 
-Small-business jobs done by your AI: answer new leads, book jobs, chase invoices, ask for reviews. Your AI drafts each message and you approve every send.
+Small-business jobs done by your AI: answer new leads, book jobs, chase invoices, ask for reviews. You decide what it may send on its own.
 
 Free to add. The full job guides unlock when you own Frank Chan's Business AI Playbook, sold at [askfrankchan.com](https://askfrankchan.com).
 
