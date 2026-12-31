@@ -7,7 +7,7 @@
       "name": "showmenow",
       "source": "./plugins/showmenow",
       "description": "Small-business jobs done by your AI: answer leads, book jobs, chase invoices, ask for reviews. Free to add; the full job guides unlock when you own Frank Chan's Business AI Playbook.",
-      "version": "1.6.1"
+      "version": "1.6.2"
     }
   ]
 }
